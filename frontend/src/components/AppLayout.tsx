@@ -3,6 +3,7 @@ import { useState } from "react";
 import { NavLink, Outlet } from "react-router-dom";
 
 import logoBadge from "@/assets/logo/diario-diniz-badge-claro.svg";
+import { LinkFonte } from "@/components/LinkFonte";
 import { BotaoInstalarApp } from "@/components/BotaoInstalarApp";
 import { Button } from "@/components/ui/button";
 import {
@@ -288,6 +289,8 @@ function SidebarBody({
         <p className="mt-3 text-[10px] uppercase tracking-[0.18em] opacity-40">
           v1.0
         </p>
+        {/* Exigido pela AGPL-3.0 §13 — ver components/LinkFonte.tsx. */}
+        <LinkFonte className="mt-1 block" />
       </div>
     </div>
   );

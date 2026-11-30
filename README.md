@@ -649,6 +649,28 @@ feature/* → develop → main
 - **Identidade visual:** paleta de marca olive/linho/ferrugem com tokens semânticos, tipografia Fraunces + Geist em hierarquia editorial, light mode permanente e a varredura de telas concluída (listagens, detalhes e formulários). Fonte da verdade em [`DESIGN.md`](./DESIGN.md).
 - **Testes:** 1.076 testes no backend; no frontend, testes de função pura e de componente (vitest + jsdom + testing-library + MSW), rodando no mesmo `npm test` que o CI executa.
 
+## Licença
+
+[GNU AGPL-3.0](./LICENSE).
+
+A escolha não é a de praxe, e a diferença importa: a AGPL é a versão **de rede**
+da GPL. Quem rodar este sistema como serviço acessível pela internet — uma
+escola, uma empresa, qualquer um — é obrigado a oferecer o código-fonte,
+**incluindo as modificações que fizer**, aos usuários desse serviço. Com MIT ou
+Apache seria legítimo pegar este código, fechá-lo e vender como produto
+proprietário; com AGPL, não é.
+
+É por isso que existe um link para o fonte no rodapé das duas interfaces (staff
+e portal do responsável): o §13 da licença exige que a oferta alcance quem
+acessa pela rede, e um arquivo `LICENSE` no repositório não alcança quem só
+abriu a tela.
+
+Contribuições entram sob a mesma licença — ver [`CONTRIBUTING.md`](./CONTRIBUTING.md).
+
+Falha de segurança não vai em issue pública: o procedimento está em
+[`SECURITY.md`](./SECURITY.md). Vale ler o começo dele antes de apontar um
+scanner para cá — este sistema guarda dado pessoal de menor de idade.
+
 ## Backlog (não implementado)
 
 A lista priorizada por fases vive em [`CLAUDE.md`](./CLAUDE.md) (seção Roadmap). Resumo do que ainda falta:
