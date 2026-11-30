@@ -1,5 +1,6 @@
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
 
+import { LinkFonte } from "@/components/LinkFonte";
 import { Button } from "@/components/ui/button";
 import { usePortalAuth } from "@/features/portal/usePortalAuth";
 
@@ -66,6 +67,14 @@ export function PortalLayout() {
       <main className="mx-auto max-w-3xl px-4 py-6 space-y-6">
         <Outlet />
       </main>
+
+      {/* O portal nao tinha rodape. Ele nasce aqui por exigencia da AGPL-3.0
+          §13: o responsavel tambem interage com o sistema pela rede, e a
+          oferta do fonte nao distingue perfil. Ver components/LinkFonte.tsx. */}
+      <footer className="mx-auto max-w-3xl px-4 pb-8 pt-2">
+        <div className="h-px w-8 mb-3" style={{ background: "var(--ferrugem)" }} />
+        <LinkFonte />
+      </footer>
     </div>
   );
 }
